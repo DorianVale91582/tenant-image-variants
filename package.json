@@ -1,0 +1,9 @@
+{
+  "name": "tenant-image-variants",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"typecheck": "tsc --noEmit", "test": "tsx src/tenant-image.test.ts", "run": "tsx src/tenant-image.ts"},
+  "dependencies": {"zod": "^3.23.8"},
+  "devDependencies": {"tsx": "^4.19.0", "typescript": "^5.6.3", "@types/node": "^22.0.0"}
+}
